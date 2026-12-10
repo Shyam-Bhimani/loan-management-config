@@ -1,0 +1,7 @@
+server:
+  port: 8081
+
+customer:
+  service:
+    message: Customer configuration loaded from Git
+    version: v1

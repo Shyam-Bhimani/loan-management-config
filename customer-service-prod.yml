@@ -1,0 +1,3 @@
+customer:
+  service:
+    message: Customer Service PROD environment

@@ -1,0 +1,7 @@
+server:
+  port: 8082
+
+loan:
+  service:
+    message: Loan configuration loaded from Git
+    version: v1

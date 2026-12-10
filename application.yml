@@ -1,0 +1,9 @@
+company:
+  name: Loan Management System
+
+application:
+  environment: common
+
+logging:
+  level:
+    root: INFO
