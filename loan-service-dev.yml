@@ -1,3 +1,17 @@
-loan:
-  service:
-    message: Loan Service DEV environment
+company:
+  name: Loan Management System
+
+application:
+  environment: common
+
+logging:
+  level:
+    root: INFO
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+
+  instance:
+    prefer-ip-address: true

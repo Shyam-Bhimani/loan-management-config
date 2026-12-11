@@ -1,3 +1,7 @@
 customer:
   service:
     message: Customer Service DEV environment
+
+logging:
+  level:
+    com.loan.customer: DEBUG
